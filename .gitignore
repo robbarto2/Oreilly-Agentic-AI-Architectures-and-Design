@@ -3,3 +3,8 @@ __pycache__/
 *.pyc
 .DS_Store
 .env
+venv/
+*.sqlite3
+*.bin
+lc_chroma/
+lc_agent_chroma/
